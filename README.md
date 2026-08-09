@@ -14,10 +14,11 @@ My development workflow is AI-assisted. I define the architecture and requiremen
 
 Python · R · SQL · TypeScript · Next.js · AWS · Anthropic / OpenAI / Gemini APIs · MCP servers · RAG / pgvector · multi-agent workflows
 
-### Current work
+### Selected work
 
-- Writing *Harnessing AI* at [Roma](https://mgcthompson.substack.com), a series about workflow design, evaluation and getting useful work from AI systems
-- Building small AI tools and agent workflows, with selected projects published here when they are ready
+- [Octi](https://octi.allmodelsarewrong.xyz/) — a product prototype for an AI research partner that scopes briefs, coordinates specialist passes and shows its evidence and confidence
+- [*Right-Sizing the Model*](https://mgcthompson.substack.com/p/right-sizing-the-model) — an evaluation of open-source models in graph and loop workflows, comparing quality, reliability and cost
+- More writing at [Roma](https://mgcthompson.substack.com)
 
 ### Elsewhere
 
