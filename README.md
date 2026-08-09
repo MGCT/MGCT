@@ -1,27 +1,23 @@
-## Mark Thompson
+# Mark Thompson
 
-Director of Insights & Operations. Fifteen years in consumer research; the last two
-building the data and AI systems that sit underneath it.
+Research and insights leader working across operations, data systems and applied AI.
 
-I work in the overlap between research and engineering — senior client and methodology
-work on one side, hands-on building on the other. Mostly that means designing AI
-workflows that fit how a research business actually operates, rather than bolting a
-chatbot onto it.
+I’ve spent 15 years in market research, seven of them leading client work, methodology and research teams. Alongside that work, I designed and built the internal data, automation and AI systems used to make research delivery faster and more consistent.
 
-### What I build with
+I’m interested in the practical part of AI adoption: how data, context, tools and review controls need to be designed around a model before it can do useful work. That work has included research automation, a client data API, a RAG knowledge base, a custom MCP server and agent-based project workflows.
 
-Python · TypeScript / Next.js · SQL · AWS · LLM APIs · MCP servers ·
-RAG (pgvector) · multi-pass agent orchestration
+### How I build
 
-### Currently
+My development workflow is AI-assisted. I define the architecture and requirements, use coding agents during implementation, and test, iterate and operate the resulting systems.
 
-- Writing *Harnessing AI* at Roma — why the harness around a model matters more than the model itself
-- Building small AI tools and agent workflows; selected projects pinned here as they go public
+### Tools and technologies
 
-### Writing
+Python · R · SQL · TypeScript · Next.js · AWS · Anthropic / OpenAI / Gemini APIs · MCP servers · RAG / pgvector · multi-agent workflows
 
-[Roma](https://mgcthompson.substack.com) — applied AI, economics and psychology, with a
-current series on getting real-world value out of AI systems.
+### Current work
+
+- Writing *Harnessing AI* at [Roma](https://mgcthompson.substack.com), a series about workflow design, evaluation and getting useful work from AI systems
+- Building small AI tools and agent workflows, with selected projects published here when they are ready
 
 ### Elsewhere
 
